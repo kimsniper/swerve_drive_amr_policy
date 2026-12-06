@@ -1,0 +1,9 @@
+{
+  "checksums": {
+    "model.zip": "973862ec6b867c845837f31adb9479e33b78a57557675c3badb74fc9652664e0",
+    "normalization.pkl": "553474a3df21ec49f696c394c25f893be6dcb11c4b290fcca789f4f208034539"
+  },
+  "deployment_name": "swerve-amr-navigation-v1",
+  "experiment_name": "swerve-amr-navigation-v1",
+  "version": 1
+}
